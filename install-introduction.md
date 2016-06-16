@@ -10,9 +10,9 @@ apt-get install mysql-server
 ```
 ## Get the code
 ``` bash
-wget https://github.com/nanshihui/toolforspider/archive/master.zip
+wget https://github.com/nanshihui/normal_hack/archive/master.zip
 unzip master.zip 
-cd toolforspider-master/
+cd normal_hack-master/
 
 ```
 ## Install package
@@ -41,28 +41,23 @@ mysql -uroot -p -e 'create database datap'
 ``` 
 
 ### change password
-change you sql password both in spidermanage/spidertool/config.py
+change you sql password both in /spidertool/config.py
 toolforspider/spidermanage/spidermanage/settings.py
 ### import the data structure
 ``` bash
-mysql -uroot -p datap -e 'source /toolforspider-master/spidermanage/sqldata/Dump20160331.sql'
+mysql -uroot -p datap -e 'source /normal_hack-master/sqldata/Dump20160331.sql'
 ``` 
 ### add your username
 add your username and password in usertable
-## Add css file
-* PATH:/toolforspider-master/spidermanage/common_static/nmaptool/css/bootstrap/ 
 
-create floder named lib and download css below 
-``` bash
-http://cine9deabril.com.br/fn/jquery/jquery-ui-1.10.2.custom/css/custom-theme/jquery-ui-1.10.2.custom.css
-https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css
-``` 
+
+
 ## Add logfile
 ``` bash
 mkdir spidermanage/lib/
 touch spidermanage/lib/__init__.py
 ``` 
-add the following code to spidermanage/lib/logger.py 
+add the following code to spidertool/lib/logger.py 
 ``` bash
 #!/usr/bin/python
 # encoding=utf-8
